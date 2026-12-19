@@ -1,42 +1,48 @@
+<div align="center">
+
 # Muhammad Fatih
 
-Software engineer. Saya mengerjakan backend, web, aplikasi mobile (Android dan iOS), dan deployment. Awalnya di PHP dan Laravel, sekarang lintas bahasa dan framework. Handle online: Fathnix.
+Software Engineer · Backend, Web, Mobile, dan Deployment
 
-Saat ini saya membangun [Flux Project](https://fluxproject.pages.dev). Terbuka untuk proyek freelance, kolaborasi, dan kerja sama bisnis.
+[![Website](https://img.shields.io/badge/Website-fluxproject.pages.dev-000000?style=for-the-badge)](https://fluxproject.pages.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Fatih-000000?style=for-the-badge)](https://linkedin.com/in/muhammad-fatih-ganteng2109) [![Email](https://img.shields.io/badge/Email-mhmd.fatih2106%40gmail.com-000000?style=for-the-badge)](mailto:mhmd.fatih2106@gmail.com)
 
-- Website: [fluxproject.pages.dev](https://fluxproject.pages.dev)
-- LinkedIn: [Muhammad Fatih](https://linkedin.com/in/muhammad-fatih-ganteng2109)
-- Email: [mhmd.fatih2106@gmail.com](mailto:mhmd.fatih2106@gmail.com)
+</div>
 
-## Yang Saya Kerjakan
+---
 
-Saya menangani pekerjaan dari perancangan sistem, backend, frontend, dan aplikasi mobile, sampai deployment dan perawatan server. Saya memilih teknologi sesuai kebutuhan proyek, dengan mempertimbangkan performa, biaya, dan kemudahan perawatan.
+## Tentang
+
+Saya mengerjakan backend, web, aplikasi mobile (Android dan iOS), dan deployment. Awalnya saya di PHP dan Laravel, sekarang bekerja lintas bahasa dan framework. Online sebagai **Fathnix**.
+
+Teknologi saya pilih sesuai kebutuhan proyek, dengan mempertimbangkan performa, biaya, dan kemudahan perawatan.
 
 ## Flux Project
 
-Flux Project adalah startup jasa IT yang saya dirikan. Layanannya mencakup pembuatan website dan aplikasi web (company profile, landing page, dashboard, REST API), aplikasi mobile dengan Flutter, React Native, dan Kotlin, sistem informasi sesuai kebutuhan bisnis, serta setup deployment dan CI/CD.
+[Flux Project](https://fluxproject.pages.dev) adalah startup jasa IT yang saya dirikan. Layanannya mencakup website dan aplikasi web (company profile, landing page, dashboard, REST API), aplikasi mobile dengan Flutter, React Native, dan Kotlin, sistem informasi sesuai kebutuhan bisnis, serta setup deployment dan CI/CD.
 
-## Proyek Pilihan
-
-- [Nama Repo — deskripsi 1 kalimat]
-- [Nama Repo — deskripsi 1 kalimat]
-- [Nama Repo — deskripsi 1 kalimat]
+Terbuka untuk proyek freelance, kolaborasi, dan kerja sama bisnis.
 
 ## Tech Stack
 
 | Area | Teknologi |
 | --- | --- |
-| Backend | PHP (Laravel), Node.js (NestJS, Next.js), Go, Rust |
-| Frontend | HTML, CSS, JavaScript, TypeScript, React, Vue, Angular, Tailwind CSS |
-| Mobile | Flutter (Dart), React Native, Kotlin (Android) |
-| Database | MySQL, PostgreSQL, Redis, Firebase, Supabase |
-| Infrastruktur | Linux, Docker, Kubernetes, Nginx, Cloudflare |
-| CI/CD dan VCS | Git, GitHub Actions, GitLab |
+| Backend | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,nextjs,go,rust&theme=dark&perline=7" alt="PHP, Laravel, Node.js, NestJS, Next.js, Go, Rust" /> |
+| Frontend | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,angular,tailwind&theme=dark&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Vue, Angular, Tailwind CSS" /> |
+| Mobile | <img src="https://skillicons.dev/icons?i=flutter,dart,react,kotlin&theme=dark&perline=4" alt="Flutter, Dart, React Native, Kotlin" /> |
+| Database | <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,firebase,supabase&theme=dark&perline=5" alt="MySQL, PostgreSQL, Redis, Firebase, Supabase" /> |
+| Infrastruktur | <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,cloudflare&theme=dark&perline=5" alt="Linux, Docker, Kubernetes, Nginx, Cloudflare" /> |
+| CI/CD dan VCS | <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab&theme=dark&perline=4" alt="Git, GitHub, GitHub Actions, GitLab" /> |
 
-## Infrastruktur
+## Proyek Pilihan
 
-Saya mengelola VPS sendiri lewat SSH: konfigurasi server Linux, deployment dengan Docker, dan Kubernetes untuk sistem yang lebih besar. Web server dan reverse proxy saya atur dengan Nginx, dan pipeline CI/CD berjalan di GitLab atau GitHub Actions.
+| Proyek | Deskripsi | Stack |
+| --- | --- | --- |
+| [Nama Repo](https://github.com/Fathnix/nama-repo) | Deskripsi 1 kalimat | Laravel, React |
+| [Nama Repo](https://github.com/Fathnix/nama-repo) | Deskripsi 1 kalimat | Flutter, Firebase |
+| [Nama Repo](https://github.com/Fathnix/nama-repo) | Deskripsi 1 kalimat | Docker, Nginx |
 
 ## Cara Kerja
+
+Saya mengelola VPS sendiri lewat SSH: konfigurasi server Linux, deployment dengan Docker, dan Kubernetes untuk sistem yang lebih besar. Web server dan reverse proxy saya atur dengan Nginx, dan CI/CD berjalan di GitLab atau GitHub Actions.
 
 Saya memakai AI agent (Claude Code, Antigravity, Codex, Hermes) untuk implementasi dan refactoring. Keputusan arsitektur, code review, dan pengujian tetap saya pegang sendiri.
